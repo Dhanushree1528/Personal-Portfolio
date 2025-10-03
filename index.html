@@ -14,167 +14,175 @@
             crossorigin="anonymous" referrerpolicy="no-referrer" /> 
     <link rel="stylesheet" href="styles.css"> 
     <link rel="stylesheet" href="responsive.css"> 
+    <!-- Lottie player for animations -->
+    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
 </head> 
 
 <body> 
-    <!-- Navbar header section -->
-    <header class="header"> 
-        <nav class="navbar"> 
-            <div class="logo"> 
-                <h2 class="logo-heading">R Dhanushree</h2> 
-            </div> 
-            <div class="hamburger" id="hamburger"> 
-                <i class="fas fa-bars hamburger-icon"></i> 
-                <i class="fas fa-times cross-icon"></i> 
-            </div> 
-            <div class="menu"> 
-                <ul class="menu-list"> 
-                    <li class="menu-list-items"> 
-                        <a class="links" href="#home"> 
-                            Home 
-                        </a> 
-                    </li> 
-                    <li class="menu-list-items"> 
-                        <a class="links" href="#portfolio"> 
-                            Portfolio 
-                        </a> 
-                    </li> 
-                    <li class="menu-list-items"> 
-                        <a class="links" href="#about"> 
-                            About 
-                        </a> 
-                    </li> 
-                    <li class="menu-list-items"> 
-                        <a class="links" href="#services"> 
-                            Services 
-                        </a> 
-                    </li> 
-                    <li class="menu-list-items"> 
-                        <a class="links" href="#contact"> 
-                            Contact Me 
-                        </a> 
-                    </li> 
-                </ul> 
-            </div> 
-        </nav> 
-    </header> 
+    
+    <header class="header">
+  <div class="logo">
+    <a href="#home" class="logo-link">
+      <div class="logo-circle">
+        <span class="logo-initials">D</span>
+      </div>
+      <h2 class="logo-heading">Dhanushree</h2>
+    </a>
+  </div>
+
+  <nav class="navbar">
+    <div class="hamburger" id="hamburger">
+      <i class="fas fa-bars hamburger-icon"></i>
+      <i class="fas fa-times cross-icon"></i>
+    </div>
+    <div class="menu">
+      <ul class="menu-list">
+        <li class="menu-list-items"><a class="links" href="#home">Home</a></li>
+        <li class="menu-list-items"><a class="links" href="#portfolio">Portfolio</a></li>
+        <li class="menu-list-items"><a class="links" href="#skills">Skills</a></li>
+        <li class="menu-list-items"><a class="links" href="#about">About</a></li>
+        <li class="menu-list-items"><a class="links" href="#contact">Contact Me</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
 
     <!-- Main hero banner -->
-    <section id="home" class="hero"> 
-        <div class="intro"> 
-            <div class="headings"> 
-                <h3 class="greet-head">Hello, I'm</h3> 
-                <h1 class="my-heading">R Dhanushree</h1> 
-                <h4 class="sub-heading"> 
-                    Aspiring Web Developer
-                </h4> 
-            </div> 
-            <div class="intro-buttons"> 
-                <button class="btn common-btn">Hire Me</button> 
-                <button class="btn ghost-btn">Get Resume</button> 
+     <section id="home" class="hero">
+  <div class="intro">
+    <div class="headings">
+      <h3 class="greet-head">Hello, I'm</h3>
+      <h1 class="my-heading">R Dhanushree</h1>
+      <h4 class="sub-heading">Aspiring Web Developer</h4>
+    </div>
+    <div class="intro-buttons">
+      <button id="hireMeBtn" class="btn common-btn">Hire Me</button>
+      <button class="btn ghost-btn" id="getResumeBtn">Get Resume</button>    
+    </div>
+  </div>
+  <div class="hero-right">
+<lottie-player
+  src="https://assets10.lottiefiles.com/packages/lf20_1pxqjqps.json"
+  background="transparent"
+  speed="1"
+  style="max-width: 100%; width: 500px; height: auto;"
+  loop
+  autoplay>
+</lottie-player>
+  </div>
+</section>
 
-            </div>
+ 
+  
+<!-- Portfolio Section -->
+<section class="portfolio" id="portfolio"> 
+  <div class="portfolio-heading"> 
+    <h1 class="my-heading text-center">Featured Portfolio</h1> 
+  </div> 
 
-            <div class="hero-right">
-            <lottie-player
-             src="https://assets10.lottiefiles.com/packages/lf20_1pxqjqps.json"
-                background="transparent"
-                speed="1"
-                style="width: 400px; height: 500px;"
-                loop
-                autoplay>
-            </lottie-player>
-        </div> 
-        </div> 
-    </section> 
+  <div class="portfolio-content"> 
+    <div class="my-row"> 
 
-    <!-- Portfolio Section -->
-    <section class="portfolio" id="portfolio"> 
-        <div class="portfolio-heading"> 
-            <h1 class="my-heading text-center">Featured Portfolio</h1> 
+      <!-- Excel Dashboard -->
+      <div class="my-col"> 
+        <div class="my-card port-card float-card clickable-card" data-url="https://your-live-project-link.com" role="button" tabindex="0"> 
+          <div class="image"> 
+            <img src="images/coffee.png" alt="Excel Dashboard"> 
+          </div> 
+          <h3 class="greet-heading blue-text">Excel Dashboard</h3> 
+          <div class="project-links">
+            <a href="https://github.com/Dhanushree1528/Coffee-Shop-Sales" target="_blank" class="project-link github-link" onclick="event.stopPropagation()">
+          
+              <i class="fab fa-github"></i> GitHub
+            </a>
+          </div>
         </div> 
-        <div class="portfolio-content"> 
-            <div class="my-row"> 
-                <div class="my-col"> 
-                    <div class="my-card port-card"> 
-                        <div class="image"> 
-                            <img src="images/1.jpg"
-                                alt="Web Design Image"> 
-                        </div> 
-                        <h3 class="greet-heading blue-text">Web Design</h3> 
-                        <p class="small-para blue-text">Designing</p> 
-                    </div> 
-                </div> 
-                <div class="my-col"> 
-                    <div class="my-card port-card"> 
-                        <div class="image"> 
-                            <img src="images/2.jpg"
-                                alt="Web Development Image"> 
-                        </div> 
-                        <h3 class="greet-heading blue-text"> 
-                            Web Development 
-                        </h3> 
-                        <p class="small-para blue-text">Development</p> 
-                    </div> 
-                </div> 
-                <div class="my-col"> 
-                    <div class="my-card port-card"> 
-                        <div class="image"> 
-                            <img src="images/3.jpg" alt="SEO Image"> 
-                        </div> 
-                        <h3 class="greet-heading blue-text">SEO</h3> 
-                        <p class="small-para blue-text">Optimization</p> 
-                    </div> 
-                </div> 
-            </div> 
-            <div class="my-row"> 
-                <div class="my-col"> 
-                    <div class="my-card port-card"> 
-                        <div class="image"> 
-                            <img src="images/4.jpg"
-                                alt="Content Writting Image"> 
-                        </div> 
-                        <h3 class="greet-heading blue-text"> 
-                            Content Writing 
-                        </h3> 
-                        <p class="small-para blue-text">Writing</p> 
-                    </div> 
-                </div> 
-                <div class="my-col"> 
-                    <div class="my-card port-card"> 
-                        <div class="image"> 
-                            <img src="images/5.jpg"
-                                alt="Wordpress Image"> 
-                        </div> 
-                        <h3 class="greet-heading blue-text"> 
-                            WordPress Dev 
-                        </h3> 
-                        <p class="small-para blue-text"> 
-                            Content Management System 
-                        </p> 
-                    </div> 
-                </div> 
-                <div class="my-col"> 
-                    <div class="my-card port-card"> 
-                        <div class="image"> 
-                            <img src="images/6.jpg"
-                                alt="Video Editing Image"> 
-                        </div> 
-                        <h3 class="greet-heading blue-text"> 
-                            Video Editing 
-                        </h3> 
-                        <p class="small-para blue-text">Editing</p> 
-                    </div> 
-                </div> 
-            </div> 
-        </div> 
-    </section> 
+      </div> 
 
-    <!-- About Section -->
-    <section id="about" class="about"> 
-        <div class="about-text"> 
-            <h1 class="my-heading">About Me</h1> 
-            <p class="lead-para"> 
+      <!-- Power BI -->
+      <div class="my-col"> 
+        <div class="my-card port-card float-card"> 
+          <div class="image"> 
+            <img src="images/img2.png" alt="Power BI Project"> 
+          </div> 
+          <h3 class="greet-heading blue-text">Power BI</h3> 
+          <p class="small-para blue-text">On going</p> 
+        </div> 
+      </div>
+
+      <!-- E-commerce Website -->
+      <div class="my-col">
+        <div class="my-card port-card float-card clickable-card" data-url="https://your-live-project-link.com" role="button" tabindex="0">
+          <div class="image">
+            <img src="images/ecommerce.jpeg" alt="E-commerce Website">
+          </div>
+          <h3 class="greet-heading blue-text">E-commerce Website</h3>
+          <div class="project-links">
+            <a href="https://github.com/AnyashreeSM/e-commerceWebsite" target="_blank" class="project-link github-link" onclick="event.stopPropagation()">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!--skills section-->
+
+<section class="skills" id="skills">
+  <div class="skills-heading">
+    <h1 class="my-heading text-center">My Skills</h1>
+  </div>
+  <div class="skills-content">
+    <div class="skill-bar">
+      <span class="skill-title">HTML</span>
+      <div class="bar-bg">
+        <div class="bar html"><span class="bar-label">90%</span></div>
+      </div>
+    </div>
+    <div class="skill-bar">
+      <span class="skill-title">CSS</span>
+      <div class="bar-bg">
+        <div class="bar css"><span class="bar-label">80%</span></div>
+      </div>
+    </div>
+    <div class="skill-bar">
+      <span class="skill-title">JavaScript</span>
+      <div class="bar-bg">
+        <div class="bar js"><span class="bar-label">60%</span></div>
+      </div>
+    </div>
+    <div class="skill-bar">
+      <span class="skill-title">Python</span>
+      <div class="bar-bg">
+        <div class="bar python"><span class="bar-label">85%</span></div>
+      </div>
+    </div>
+    <div class="skill-bar">
+      <span class="skill-title">SQL</span>
+      <div class="bar-bg">
+        <div class="bar sql"><span class="bar-label">75%</span></div>
+      </div>
+    </div>
+    
+
+  </div>
+</section>
+
+
+<!--About Section-->
+<section id="about" class="about-advanced">
+    <div class="about-card">
+        <div class="about-img-wrap">
+            <img src="images/profilepic.jpeg" alt="Profile picture of R Dhanushree" class="about-img" />
+            <div class="about-img-glow"></div>
+        </div>
+        <div class="about-content">
+            <h1 class="about-title">About Me</h1>
+            <p class="about-description">
                 I’m R. Dhanushree, an MCA student passionate about both Web Development and Data Analytics.
                  I enjoy creating user-friendly web applications while also exploring how data can uncover patterns and support better decision-making. 
                  My projects reflect this dual interest — from building an E-commerce Website and a Portfolio site to developing an Excel Dashboard, 
@@ -183,158 +191,72 @@
                   I bring a blend of technical and analytical skills to my work.
                    My long-term goal is to grow into a versatile professional who bridges the gap between 
                    data-driven insights and practical web solutions.
-            </p> 
-        </div> 
-        <div class="about-image"> 
-            <img src="images/profilepic.jpeg" alt="About Image"> 
-        </div> 
-    </section> 
+            </p>
+        </div>
+    </div>
+</section>
 
-    <!-- Services Section -->
-    <section class="services" id="services"> 
-        <div class="services-heading"> 
-            <h1 class="my-heading text-center">My Services</h1> 
-        </div> 
-        <div class="services-content"> 
-            <div class="my-row"> 
-                <div class="my-col"> 
-                    <div class="my-card"> 
-                        <div class="icon"> 
-                            <i class="fas fa-paint-brush"></i> 
-                        </div> 
-                        <h3 class="greet-heading blue-text">Web Design</h3> 
-                        <p class="small-para"> 
-                            Web development refers to the creating, 
-                            building, and maintaining 
-                            of websites. It includes aspects such as 
-                            web design, web publishing, 
-                            web programming, and database management. 
-                            It is the creation of an 
-                            application that works over the internet 
-                            i.e. websites. 
-                        </p> 
-                        <p class="small-para"> 
-                            Web development refers to the creating, 
-                            building, and maintaining 
-                            of websites. It includes aspects such as 
-                            web design, web publishing, 
-                            web programming, and database management. 
-                            It is the creation of an 
-                            application that works over the internet 
-                            i.e. websites. 
-                        </p> 
-                    </div> 
-                </div> 
-                <div class="my-col"> 
-                    <div class="my-card"> 
-                        <div class="icon"> 
-                            <i class="fa-solid fa-code"></i> 
-                        </div> 
-                        <h3 class="greet-heading blue-text"> 
-                            Web Development 
-                        </h3> 
-                        <p class="small-para"> 
-                            Web development refers to the creating, 
-                            building, and maintaining 
-                            of websites. It includes aspects such as 
-                            web design, web publishing, 
-                            web programming, and database management. 
-                            It is the creation of an 
-                            application that works over the internet 
-                            i.e. websites. 
-                        </p> 
-                        <p class="small-para"> 
-                            Web development refers to the creating, 
-                            building, and maintaining 
-                            of websites. It includes aspects such as 
-                            web design, web publishing, 
-                            web programming, and database management. 
-                            It is the creation of an 
-                            application that works over the internet 
-                            i.e. websites. 
-                        </p> 
-                    </div> 
-                </div> 
-                <div class="my-col"> 
-                    <div class="my-card"> 
-                        <div class="icon"> 
-                            <i class="fas fa-chart-line"></i> 
-                        </div> 
-                        <h3 class="greet-heading blue-text">SEO</h3> 
-                        <p class="small-para"> 
-                            Web development refers to the creating, 
-                            building, and maintaining 
-                            of websites. It includes aspects such as 
-                            web design, web publishing, 
-                            web programming, and database management. 
-                            It is the creation of an 
-                            application that works over the internet 
-                            i.e. websites. 
-                        </p> 
-                        <p class="small-para"> 
-                            Web development refers to the creating, 
-                            building, and maintaining 
-                            of websites. It includes aspects such as 
-                            web design, web publishing, 
-                            web programming, and database management. 
-                            It is the creation of an 
-                            application that works over the internet 
-                            i.e. websites. 
-                        </p> 
-                    </div> 
-                </div> 
-            </div> 
-                
-        </div> 
-    </section> 
-
-    <!-- Contact me section -->
-    <section class="contact" id="contact"> 
-        <div class="contact-heading"> 
+ 
+<!--Contact Section-->
+    <section class="contact-advanced" id="contact">
+                <div class="contact-heading"> 
             <h1 class="my-heading text-center">Contact Me</h1> 
         </div> 
-        <div class="contact-content"> 
-            <div class="contact-form-container"> 
-                <h1 class="greet-heading">Get In Touch</h1> 
-                <form class="contact-form"> 
-                    <input class="form-controls" type="text"
-                        placeholder="Your Name"> 
-                    <input class="form-controls" type="text"
-                        placeholder="Your Email"> 
-                    <input class="form-controls" type="text"
-                        placeholder="Your Phone"> 
-                    <textarea class="form-controls"
-                            placeholder="Write your message"
-                            name="message" id="" cols="30"
-                            rows="10"> 
-                    </textarea> 
-                    <input class="form-btn btn common-btn"
-                        type="submit" value="Send Message"> 
-                </form> 
-            </div> 
-            <div class="contact-details"> 
-                <h1 class="greet-heading">My Contact Details</h1> 
-                <div class="details"> 
-                    <h5 class="contact-heading">EMAIL</h5> 
-                    <p class="contact-text">example@gmail.com</p> 
-                </div> 
-                <div class="details"> 
-                    <h5 class="contact-heading">PHONE</h5> 
-                    <p class="contact-text">+91 0123456789</p> 
-                </div> 
-                <div class="details"> 
-                    <h5 class="contact-heading">FAX</h5> 
-                    <p class="contact-text">+91 0123456789</p> 
-                </div> 
-                <div class="details"> 
-                    <h5 class="contact-heading">ADDRESS</h5> 
-                    <p class="contact-text">San Francisco, CA</p> 
-                    <p>4th Floor8 Lower</p> 
-                    <p>San Francisco street, M1 50F</p> 
-                </div> 
-            </div> 
-        </div> 
-    </section> 
+  <div class="contact-container">
+    
+    <div class="contact-form-container">
+      <h1 class="contact-title">Get In Touch</h1>
+      <form class="contact-form" novalidate>
+        <div class="form-group">
+          <input type="text" id="name" name="name" required autocomplete="off" />
+          <label for="name">Your Name</label>
+          <span class="focus-border"></span>
+        </div>
+        <div class="form-group">
+          <input type="email" id="email" name="email" required autocomplete="off" />
+          <label for="email">Your Email</label>
+          <span class="focus-border"></span>
+        </div>
+        <div class="form-group">
+          <input type="tel" id="phone" name="phone" autocomplete="off" />
+          <label for="phone">Your Phone</label>
+          <span class="focus-border"></span>
+        </div>
+        <div class="form-group textarea-group">
+          <textarea id="message" name="message" rows="5" placeholder="Write your message..."></textarea>
+          <span class="focus-border"></span>
+        </div>
+        <button type="submit" class="btn-submit">Send Message</button>
+      </form>
+    </div>
+    <div class="contact-info">
+      <h1 class="contact-title">My Contact Details</h1>
+      <div class="info-item">
+        <i class="fas fa-envelope"></i>
+        <div>
+          <h3>Email</h3>
+          <p>dhanushreer5@gmail.com</p>
+        </div>
+      </div>
+      <div class="info-item">
+        <i class="fas fa-phone-alt"></i>
+        <div>
+          <h3>Phone</h3>
+          <p>+91 0123456789</p>
+        </div>
+      </div>
+      <div class="info-item">
+        <i class="fas fa-map-marker-alt"></i>
+        <div>
+          <h3>Address</h3>
+          <p>Mangalore,Karnataka</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
 
     <!-- Footer section -->
     <footer class="footer"> 
@@ -344,24 +266,19 @@
             </h4> 
             <div class="social-links"> 
                 <div class="footer-menu"> 
-                    <ul class="footer-menu-list"> 
+                    <ul class="footer-menu-list">  
                         <li class="footer-list-items"> 
-                            <a class="footer-links" href="#"> 
-                                <i class="fab fa-facebook-f"></i> 
-                            </a> 
-                        </li> 
-                        <li class="footer-list-items"> 
-                            <a class="footer-links" href="#"> 
+                            <a class="footer-links" href="https://x.com/home"> 
                                 <i class="fab fa-twitter"></i> 
                             </a> 
                         </li> 
                         <li class="footer-list-items"> 
-                            <a class="footer-links" href="#"> 
-                                <i class="fab fa-instagram"></i> 
+                            <a class="footer-links" href="https://github.com/Dhanushree1528"> 
+                                <i class="fab fa-github"></i> 
                             </a> 
                         </li> 
                         <li class="footer-list-items"> 
-                            <a class="footer-links" href="#"> 
+                            <a class="footer-links" href="https://www.linkedin.com/in/r-dhanushree-74a56b323"> 
                                 <i class="fab fa-linkedin-in"></i> 
                             </a> 
                         </li> 
@@ -371,13 +288,26 @@
         </div> 
     </footer> 
 
+<!-- Resume Modal -->
+
+
+
     <script src= 
 "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/js/all.min.js"
         integrity= 
 "sha512-uKQ39gEGiyUJl4AI6L+ekBdGKpGw4xJ55+xyJG7YFlJokPNYegn9KwQ3P8A7aFQAUtUsAQHep+d/lrGqrbPIDQ=="
         crossorigin="anonymous" referrerpolicy="no-referrer"> 
+        
     </script> 
-    <script src="script.js"></script> 
+    <!-- Resume Modal -->
+<div id="resumeModal" class="modal">
+  <div class="modal-content">
+    <span class="close-button" id="closeModal">&times;</span>
+    <iframe id="resumeFrame" src="" frameborder="0" width="100%" height="600px"></iframe>
+  </div>
+</div>
+
+   <script src="main.js"></script>
 </body> 
 
 </html>
